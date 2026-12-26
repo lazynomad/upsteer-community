@@ -1,6 +1,7 @@
 name: Report a bug
 description: Tell us what went wrong on your phone or in UpSteer Home.
 labels: ["bug"]
+assignees: ["lazynomad"]
 body:
   - type: markdown
     attributes:

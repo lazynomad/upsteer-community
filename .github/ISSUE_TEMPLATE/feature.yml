@@ -1,6 +1,7 @@
 name: Request a feature
 description: Suggest an improvement to UpSteer or UpSteer Home.
 labels: ["enhancement"]
+assignees: ["lazynomad"]
 body:
   - type: markdown
     attributes:
