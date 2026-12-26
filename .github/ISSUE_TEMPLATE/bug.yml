@@ -1,0 +1,36 @@
+name: Report a bug
+description: Tell us what went wrong on your phone or in UpSteer Home.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Use made-up examples. Leave out chats, screenshots, logs, personal details, addresses, invitations and keys.
+        For private help or security concerns, email [support@upsteer.ai](mailto:support@upsteer.ai).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - iPhone or iPad
+        - Android
+        - UpSteer Home on macOS
+        - UpSteer Home on Windows
+        - UpSteer Home on Linux
+        - Connecting a phone to Home
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: What were you doing, and what did you expect instead?
+      placeholder: I scanned a new invitation. The app returned to the scanner instead of opening a chat.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App and operating system versions (optional)
+      placeholder: UpSteer version, device software version

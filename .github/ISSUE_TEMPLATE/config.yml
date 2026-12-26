@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private support and security reports
+    url: https://upsteer.ai/help
+    about: Email support@upsteer.ai for anything private or sensitive.
+  - name: Ask the community
+    url: https://github.com/lazynomad/upsteer-community/discussions
+    about: Ask a question or share a tip publicly.

@@ -1,0 +1,16 @@
+name: Request a feature
+description: Suggest an improvement to UpSteer or UpSteer Home.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request will be public.** Use fictional examples and leave out personal information, chats, logs, invitations and keys.
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like to do?
+      description: Tell us what would make your day easier.
+      placeholder: I would like to pause my morning brief while I am on vacation and resume it when I get back.
+    validations:
+      required: true
